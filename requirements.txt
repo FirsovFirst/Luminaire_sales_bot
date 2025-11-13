@@ -1,0 +1,8 @@
+python-telegram-bot==13.15
+scikit-learn==1.3.2
+nltk==3.8.1
+pymorphy2==0.9.1
+pymorphy2-dicts-ru==2.4.417127.4579844
+dawg-python==0.7.2
+numpy==1.24.3
+python-dotenv==1.0.0
